@@ -1,0 +1,9 @@
+streamlit
+streamlit-authenticator
+fpdf
+reportlab
+pandas
+SQLAlchemy
+pytesseract
+plotly
+requests
